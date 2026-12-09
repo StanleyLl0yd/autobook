@@ -13,6 +13,8 @@ account, backend, analytics, advertising, or a permanent network connection.
 
 > Your vehicle history and everything that comes next.
 
+[Official project page](https://stanleyll0yd.github.io/en/apps/autobook/)
+
 ## Current scope
 
 The `0.1.1` source release includes:
